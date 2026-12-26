@@ -1,0 +1,12 @@
+American Shorthair Cat — Mint · CC0 1.0
+    https://mint.gg/free-3d-models/american-shorthair-cat
+    https://creativecommons.org/publicdomain/zero/1.0/
+    基于原始模型调整网格、尾巴与胡须，加入表面细节与动态材质。近景使用细分模型。
+
+
+新增旅伴模型
+    Tabby House Cat — Mint · CC0 1.0     https://mint.gg/free-3d-models/tabby-house-cat
+    Siberian Cat — Mint · CC0 1.0     https://mint.gg/free-3d-models/siberian-cat
+    British Shorthair Cat — Mint · CC0 1.0     https://mint.gg/free-3d-models/british-shorthair-cat
+    Siamese Cat — Mint · CC0 1.0     https://mint.gg/free-3d-models/siamese-cat
+    以上猫咪基于独立的 GLB 网格，经过 Blender 焊接、局部修整、胡须补充及曲面细分。毛色、法线与姿势由游戏动态处理。

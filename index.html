@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>星汐飞邮 · 黄昏试玩 · R3.1</title>
+<meta name="description" content="带一只猫穿过晚霞，在雾港坐下来玩一局纸牌。">
+<link rel="icon" href="./cat.png"><link rel="preload" as="image" href="./sky.webp">
+<style>
+*{box-sizing:border-box}
+body,html{margin:0;overflow:hidden;height:100%;background:#0d1024;color:#fff5df;font:16px/1.5 "Microsoft Yahei",sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;outline:0;touch-action:none}
+#intro{position:fixed;inset:0;background:linear-gradient(90deg,#120e27e8,transparent 72%),linear-gradient(0deg,#0d1024b0,transparent 33%),url(sky.webp) 50% 42%/cover;display:flex;align-items:center;transition:opacity .5s}
+#intro.out{opacity:0;pointer-events:none}
+main{margin-left:9vw;padding-bottom:1vh;max-width:86vw}
+small{font:bold clamp(13px,1.3vw,19px) Georgia;letter-spacing:.42em;color:#ffcf9c}
+h1{font:700 clamp(52px,7.8vw,130px)/1.2 KaiTi,STKaiti,serif;margin:.12em 0 .18em;letter-spacing:.05em;text-shadow:0 4px 24px #200d2750}
+p{margin:0 0 6vh;letter-spacing:.12em;font-size:clamp(16px,1.45vw,22px)}
+button{border:0;color:#301d34;background:#ffcd99;border-radius:999px;padding:15px 42px;font-family:inherit;line-height:1.5;cursor:pointer;transition:transform .18s,background .18s;box-shadow:0 6px 30px #eb806423;font-size:19px;font-weight:700;letter-spacing:.1em}
+button:hover{transform:translateY(-2px);background:#ffe4b9}
+footer{position:absolute;left:9vw;bottom:5vh;font-size:14px;letter-spacing:.06em;color:#fcebd6}
+#meter{width:min(390px,80vw)}progress{display:block;appearance:none;width:100%;height:5px;border:none;border-radius:8px;overflow:hidden;background:#fff3}
+progress::-webkit-progress-bar{background:#fff3}progress::-webkit-progress-value{background:#ffca91}progress::-moz-progress-bar{background:#ffca91}
+#status{display:block;margin-bottom:14px;font-size:16px;max-width:min(480px,80vw)}
+@media(max-aspect-ratio:1/1){#intro{background:linear-gradient(0deg,#0d1024 18%,transparent 80%),url(sky.webp) 78% 12%/auto 78% no-repeat;align-items:flex-end}main{padding-bottom:17vh}p{margin-bottom:4vh}footer{right:6vw}}
+@media(max-height:450px){main{padding-bottom:6vh}h1{font-size:48px}button{padding:10px 34px}footer{bottom:3vh}}
+</style>
+<script defer src="./godot.js"></script><script defer src="./launch.js"></script>
+</head>
+<body>
+<canvas id="game" tabindex="0" aria-label="星汐飞邮游戏" oncontextmenu="return false"></canvas>
+<div id="intro"><main><small>LANTERN TIDE　/　R3.1</small><h1>星汐飞邮</h1><p>乘纸飞机追晚霞，去雾港打局牌。</p>
+<span id="status" role="status"></span><div id="meter" hidden><progress max="100" value="0"></progress></div><button id="play">开始游戏</button>
+</main><footer>单人试玩　·　电脑键鼠　·　首次加载约 62 MB　·　进度存在当前浏览器</footer></div>
+</body></html>

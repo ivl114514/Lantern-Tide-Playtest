@@ -86,7 +86,7 @@ async function launch(){
  try{
   if(!window.Engine||!window.DecompressionStream||!AbortSignal.timeout)throw Error('请用新版 Chrome 或 Edge 打开此链接。');
   if(!Engine.isWebGLAvailable(2))throw Error('没有检测到 WebGL 2，请开启浏览器硬件加速后再试。');
-  const data=await fetch('data.json?v=32',{cache:'no-cache',signal:AbortSignal.timeout(18000)}).then(r=>r.json()).catch(()=>{throw Error('无法获取资源清单，请检查网络后重试。')});
+  const data=await fetch('data.json?v=32p',{cache:'no-cache',signal:AbortSignal.timeout(18000)}).then(r=>r.json()).catch(()=>{throw Error('无法获取资源清单，请检查网络后重试。')});
   total=[...data.wasm,...data.game].reduce((n,x)=>n+x[1],0);
   started=lastByte=performance.now();report();reportTimer=setInterval(report,130);
   engine=new Engine({canvas:game,executable:'godot',args:['--main-pack','game.pck'],canvasResizePolicy:2,
@@ -95,7 +95,7 @@ async function launch(){
    onExit:()=>fail(Error('游戏已关闭。'))});
   window.loadEngineBytes=()=>unpack(data.wasm);
   const [,pck]=await Promise.all([engine.init('godot'),unpack(data.game).then(r=>r.arrayBuffer())]);
-  if(failed)return; initStep(2,'装入场景与字体');await new Promise(r=>setTimeout(r,120));
+  if(failed)return; initStep(2,'装入场景与字体');await new Promise(r=>setTimeout(r,340));
   await engine.preloadFile(new Uint8Array(pck),'game.pck');
   if(failed)return; initStep(3,'准备光影与主菜单');await new Promise(r=>setTimeout(r,160));
   await engine.start()
